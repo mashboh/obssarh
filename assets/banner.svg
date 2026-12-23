@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="أوبس صَرح 1.0 — ObsSarh 1.0">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111622"/>
+      <stop offset="55%" stop-color="#171E30"/>
+      <stop offset="100%" stop-color="#0E1420"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B5CE6"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="rec" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="19" fill="none" stroke="#28354C" stroke-width="2"/>
+  <rect x="0" y="274" width="1200" height="6" rx="3" fill="url(#accent)"/>
+
+  <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="240" y1="0" x2="240" y2="280"/>
+    <line x1="480" y1="0" x2="480" y2="280"/>
+    <line x1="720" y1="0" x2="720" y2="280"/>
+    <line x1="960" y1="0" x2="960" y2="280"/>
+  </g>
+
+  <!-- Studio Camera Aperture + Record Ring Emblem (Left) -->
+  <g transform="translate(88, 62)">
+    <rect x="0" y="0" width="156" height="156" rx="28" fill="#131C2E" stroke="#2B5CE6" stroke-width="2"/>
+    <circle cx="78" cy="78" r="46" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0.85"/>
+    <circle cx="78" cy="78" r="34" fill="none" stroke="#2B5CE6" stroke-width="2" stroke-dasharray="10 6"/>
+    <circle cx="78" cy="78" r="20" fill="url(#rec)"/>
+    <circle cx="71" cy="71" r="5" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+
+  <text x="1110" y="110" text-anchor="end" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="54" font-weight="700" fill="url(#accent)">أوبس صَرح</text>
+  <text x="1110" y="154" text-anchor="end" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="21" font-weight="500" fill="#F8FAFC">مسجّل شاشة استوديوي فائق الخفة لنظام Windows 10/11 بترميز H.264 + AAC أصلي</text>
+  <text x="1110" y="190" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94A3B8">ObsSarh — Native Hardware H.264/AAC MP4 Recorder • WASAPI Mixer • Replay Buffer • Built 100% in Sarh</text>
+
+  <g font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="944" y="218" width="166" height="32" rx="16" fill="#1E293B" stroke="#10B981" stroke-width="1"/>
+    <text x="1027" y="239" text-anchor="middle" fill="#4ADE81">328 KiB تنفيذي أصلي</text>
+
+    <rect x="756" y="218" width="176" height="32" rx="16" fill="#1E293B" stroke="#2B5CE6" stroke-width="1"/>
+    <text x="844" y="239" text-anchor="middle" fill="#93C5FD">H.264 + AAC بلا ffmpeg</text>
+
+    <rect x="568" y="218" width="176" height="32" rx="16" fill="#1E293B" stroke="#E11D48" stroke-width="1"/>
+    <text x="656" y="239" text-anchor="middle" fill="#FDA4AF">مخزن الإعادة + 9:16</text>
+
+    <rect x="378" y="218" width="178" height="32" rx="16" fill="#1E293B" stroke="#F59E0B" stroke-width="1"/>
+    <text x="467" y="239" text-anchor="middle" fill="#FDE68A">مازج WASAPI + 24/24</text>
+  </g>
+</svg>

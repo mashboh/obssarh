@@ -56,21 +56,21 @@
   </tr>
 </table>
 
-<h1>أوبس صَرح 1.0 — ObsSarh 1.0</h1>
+<h1>أوبس صَرح 1.0.1 — ObsSarh 1.0.1</h1>
 
 <p dir="rtl">
-  <strong>مسجّل شاشة استوديوي خفيف وأصيل لنظام Windows 10/11 مبني 100% بلغة «صَرح» — في ملف تنفيذي واحد بحجم <code>330 KiB</code> فقط (بلا Electron، بلا ffmpeg، بلا تتبّع). يسجّل الشاشة أو أي نافذة أو منطقة مخصصة أو وضع عمودي 9:16 بترميز H.264 + AAC في MP4 حقيقي عبر Windows Media Foundation، مع مازج صوت WASAPI، مخزن إعادة في الذاكرة (Replay Buffer)، اختصارات عالمية، ولقطات PNG فورية.</strong>
+  <strong>مسجّل شاشة استوديوي خفيف وأصيل لنظام Windows 10/11 مبني 100% بلغة «صَرح» — في ملف تنفيذي واحد بحجم <code>333.5 KiB</code> (`341,504` بايت) فقط (بلا Electron، بلا ffmpeg، بلا تتبّع). يسجّل الشاشة أو أي نافذة أو منطقة مخصصة أو وضع عمودي 9:16 بترميز H.264 + AAC في MP4 حقيقي عبر Windows Media Foundation، مع مازج صوت WASAPI، مخزن إعادة في الذاكرة (Replay Buffer)، اختصارات عالمية، ولقطات PNG فورية.</strong>
 </p>
 
 <p dir="ltr">
-  <sub>Ultra-lightweight native Windows 10/11 screen recorder built 100% in <strong>Sarh</strong> — a single 330 KiB executable with zero Electron, zero ffmpeg, and zero telemetry. Records displays, windows, custom regions, or 9:16 vertical clips directly to H.264 + AAC MP4 via Windows Media Foundation, featuring a live WASAPI Desktop/Mic Audio Mixer, in-memory Replay Buffer, global hotkeys, and full-res PNG screenshots copied straight to the clipboard.</sub>
+  <sub>Ultra-lightweight native Windows 10/11 screen recorder built 100% in <strong>Sarh</strong> — a single 333.5 KiB (341,504 bytes) executable with zero Electron, zero ffmpeg, and zero telemetry. Records displays, windows, custom regions, or 9:16 vertical clips directly to H.264 + AAC MP4 via Windows Media Foundation, featuring a live WASAPI Desktop/Mic Audio Mixer, in-memory Replay Buffer, global hotkeys, and full-res PNG screenshots copied straight to the clipboard.</sub>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/الإصدار-1.0.0-2B5CE6?style=for-the-badge" alt="Version 1.0.0" />
+  <img src="https://img.shields.io/badge/الإصدار-1.0.1-2B5CE6?style=for-the-badge" alt="Version 1.0.1" />
   <img src="https://img.shields.io/badge/اللغة-صَرح_100%25-D97706?style=for-the-badge" alt="100% Sarh" />
-  <img src="https://img.shields.io/badge/الحجم_التنفيذي-330_KiB-10B981?style=for-the-badge" alt="330 KiB Native Binary" />
-  <img src="https://img.shields.io/badge/الاختبارات-24_%2F_24-E11D48?style=for-the-badge" alt="24/24 Tests Passing" />
+  <img src="https://img.shields.io/badge/الحجم_التنفيذي-333.5_KiB-10B981?style=for-the-badge" alt="333.5 KiB Native Binary" />
+  <img src="https://img.shields.io/badge/الاختبارات-24%2F24_(16%2F16_محلي)-E11D48?style=for-the-badge" alt="24/24 Tests Passing" />
   <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/الترخيص-MIT_%2F_Apache--2.0-8B5CF6?style=for-the-badge" alt="MIT / Apache-2.0" /></a>
 </p>
 

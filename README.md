@@ -124,28 +124,16 @@
 
 ## 🚀 التحميل والاستخدام السريع
 
-حمّل **`obssarh-v1.0.0-windows-x64.exe`** (الاستوديو الرسومي) أو **`obssarh-cli-v1.0.0-windows-x64.exe`** (سطر الأوامر) من [الإصدارات (Releases)](../../releases/latest):
+حمّل **`obssarh-v1.0.0-windows-x64.exe`** من [الإصدارات (Releases)](../../releases/latest) وشغّله مباشرة دون تثبيت:
 
 ```powershell
 # تشغيل الواجهة الاستوديوية
-.\obssarh.exe
-
-# تسجيل مقطع MP4 مباشر من الطرفية (H.264 + AAC)
-.\obssarh-cli.exe record --seconds 5 --out demo.mp4
-
-# التقاط لقطة شاشة PNG كاملة الدقة + نسخها للحافظة
-.\obssarh-cli.exe screenshot --out shot.png
-
-# فحص جاهزية Media Foundation وWASAPI والمساحة الحرة
-.\obssarh-cli.exe doctor
+.\obssarh-v1.0.0-windows-x64.exe
 ```
 
 ### البناء من المصدر بلغة صَرح (`1.4.0+`)
 ```powershell
 صرح_ذاتي.exe بناء -O2 --واجهة أوبس_صرح.صرح -o obssarh.exe
-صرح_ذاتي.exe بناء -O2 أوبس_صرح.صرح -o obssarh-cli.exe
-.\obssarh-cli.exe --تضمين-موارد obssarh.exe
-.\obssarh-cli.exe --اختبار-شامل
 ```
 
 ---
